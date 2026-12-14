@@ -10,7 +10,7 @@ Asistente conversacional del simulacro de evacuación ante **lahares del volcán
 
 ## 🎥 Video del proyecto
 
-**▶️ [VER VIDEO DEL PROYECTO](https://PEGAR-AQUI-EL-LINK-DEL-VIDEO)** ⬅️ *(reemplazar con el enlace al video de máx. 10 minutos con todos los integrantes)*
+**▶️ [VER VIDEO DEL PROYECTO](https://guayastecadmin-my.sharepoint.com/:f:/g/personal/salazar-yeancarlos-abr_guayastec_edu_ec/IgC3NaFe1aUVRbyi3IXCzB4sAeZtOK0YibJr4pBri75OZuQ?e=RdyjHE)** ⬅️ 
 
 ---
 
