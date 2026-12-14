@@ -10,7 +10,7 @@ Asistente conversacional del simulacro de evacuación ante **lahares del volcán
 
 ## 🎥 Video del proyecto
 
-**▶️ [VER VIDEO DEL PROYECTO](https://guayastecadmin-my.sharepoint.com/:f:/g/personal/salazar-yeancarlos-abr_guayastec_edu_ec/IgC3NaFe1aUVRbyi3IXCzB4sAeZtOK0YibJr4pBri75OZuQ?e=RdyjHE)** ⬅️ 
+**▶️ [VER VIDEO DEL PROYECTO](https://guayastecadmin-my.sharepoint.com/:f:/g/personal/salazar-yeancarlos-abr_guayastec_edu_ec/IgC3NaFe1aUVRbyi3IXCzB4sAeZtOK0YibJr4pBri75OZuQ?e=RdyjHE)**
 
 ---
 
@@ -62,32 +62,38 @@ Asistente conversacional del simulacro de evacuación ante **lahares del volcán
 
 ### Requisitos
 
-- Python 3.11+ (o Google Colab)
+- Python 3.11+ con Jupyter (el entorno usado en las clases del Semillero) — o Google Colab como alternativa
 - Una **API key de Google Gemini** (gratuita): [aistudio.google.com/apikey](https://aistudio.google.com/apikey)
 
 > 🔑 **La API key nunca va escrita en el código.** El notebook la pide con `getpass` o la toma de la variable de entorno `GOOGLE_API_KEY`.
 
-### Opción A — Google Colab (recomendada)
-
-1. Subir el repositorio completo a Colab (o clonarlo):
-   ```
-   !git clone https://github.com/USUARIO/REPO.git
-   %cd REPO
-   ```
-2. Abrir `Ruta_Segura_Equipo5.ipynb`.
-3. Ejecutar las celdas **en orden, de arriba a abajo**. La primera celda instala las librerías; la celda de conexión pide la API key.
-
-### Opción B — Local
+### Opción A — Jupyter local (recomendada)
 
 ```bash
-git clone https://github.com/USUARIO/REPO.git
-cd REPO
-python -m venv .venv && source .venv/bin/activate   # en Windows: .venv\Scripts\activate
+git clone https://github.com/IsaacSalazar99/Equipo_5_Ruta_Segura.git
+cd Equipo_5_Ruta_Segura
+
+# crear un entorno virtual NUEVO (no reutilizar entornos de otras prácticas)
+python -m venv .venv
+.venv\Scripts\activate        # Windows  |  en Linux/Mac: source .venv/bin/activate
+
 pip install -r requirements.txt
 jupyter notebook Ruta_Segura_Equipo5.ipynb
 ```
 
-Ejecutar las celdas en orden. Tiempos de referencia: cargar los dos grafos y podarlos toma ~10 s; cada ruta se calcula en ~1–3 s.
+1. Ejecutar las celdas **en orden, de arriba a abajo** (`Shift+Enter`).
+2. ⏭️ **Saltar la primera celda** (la de `!git clone` + `%cd`): es solo para Colab — en local ya estás dentro de la carpeta del repositorio.
+3. La celda de instalación puede omitirse si ya corriste `pip install -r requirements.txt`.
+4. La celda de conexión pide la API key en un cuadro de texto (no se ve lo que pegas; es `getpass`).
+
+Tiempos de referencia: cargar los dos grafos y podarlos toma ~10 s; cada ruta se calcula en ~1–3 s; indexar las bases en Chroma toma 1–2 min (una llamada de embedding por chunk).
+
+### Opción B — Google Colab
+
+1. Abrir [colab.research.google.com](https://colab.research.google.com) → `Archivo → Abrir cuaderno → GitHub` → pegar `https://github.com/IsaacSalazar99/Equipo_5_Ruta_Segura` → abrir `Ruta_Segura_Equipo5.ipynb`.
+2. Ejecutar las celdas **en orden**, empezando por la primera (`!git clone` + `%cd`), que descarga los datos del repositorio al entorno de Colab.
+3. En el aviso "Google no creó este notebook", elegir **Ejecutar de todos modos** (aviso estándar para notebooks de GitHub).
+4. La celda de conexión pide la API key igual que en local.
 
 ### Qué muestra el notebook (en orden)
 
