@@ -1,0 +1,19 @@
+# Agentes (stack del Semillero)
+langchain
+langchain-google-genai
+langchain-chroma
+chromadb
+langgraph
+pydantic
+
+# Motor de rutas (geoespacial)
+osmnx
+geopandas
+shapely
+networkx
+folium
+
+# Multimodal / utilidades
+pillow
+jupyter
+ipywidgets
